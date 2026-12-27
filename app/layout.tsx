@@ -30,7 +30,6 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'SpendIQ — Personal Expense Intelligence',
     description: 'A modern personal expense tracker and spending analytics dashboard.',
-    url: 'https://spendiq.vercel.app',
     siteName: 'SpendIQ',
     images: [
       {
